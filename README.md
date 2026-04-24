@@ -5,7 +5,7 @@
 
 [![Telegram](https://img.shields.io/badge/Telegram-@mbvel-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/mbvel)
 [![GitHub](https://img.shields.io/badge/GitHub-mannabovelmirbek-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mannabovelmirbek)
-[![Email](https://img.shields.io/badge/Email-mannabovelmirbek0@email.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mannabovelmirbek0@email.com)
+[![Email](https://img.shields.io/badge/Email-mannabovelmirbek0@email.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mannabovelmirbek0@gmail.com)
 
 </div>
 
